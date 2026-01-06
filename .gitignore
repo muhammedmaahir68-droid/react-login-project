@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Production build
+build/
+dist/
+
+# Environment variables
+.env
+venv/
+.venv/
+
+.DS_Store{
+  "name": "react-login",
+  "version": "0.1.0",
+  "homepage": "https://your-username.github.io/your-repo-name",
+  "private": true,
+  "dependencies": {
+    // ... existing dependencies
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  }
+}
